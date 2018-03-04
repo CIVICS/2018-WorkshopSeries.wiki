@@ -15,14 +15,16 @@ New York,New York 10281-1022
 Email: TenreiroJ@sec.gov    
 
 
-| UNITED STATES DISTRICT COURT EASTERN DISTRICT OF NEW YORK | CV-17-7007     
+| UNITED STATES DISTRICT COURT EASTERN DISTRICT OF NEW YORK | 
+| - | - |
+| SECURITIES AND EXCHANGE COMMISSION, |  
+| Plaintiff, |  
+| - against- |  
+| PLEXCORPS |  
+
+CV-17-7007     
 17 Civ. ( )     
 ECF Case     
 IRIZARRY,CH.     
 COMPLAINT     
 LEVY, M.J.      |
-| - | - |
-| SECURITIES AND EXCHANGE COMMISSION, |  |
-| Plaintiff, |  |
-| - against- |  |
-| PLEXCORPS |  |
