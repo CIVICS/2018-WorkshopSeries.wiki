@@ -21,6 +21,10 @@ Email: TenreiroJ@sec.gov
 | Plaintiff, |  
 | - against- |  
 | PLEXCORPS |  
+| (a/k/a and d/b/a PLEXCOIN and SIDEPAY.CA),  | 
+| DOMINIC LACROIX and  | 
+| SABRINA PARADIS-ROYER,  | 
+
 
 CV-17-7007     
 17 Civ. ( )     
