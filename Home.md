@@ -16,7 +16,7 @@ Email: TenreiroJ@sec.gov
 
 
 | UNITED STATES DISTRICT COURT EASTERN DISTRICT OF NEW YORK | case info |
-| - | |
+| - | - |
 | SECURITIES AND EXCHANGE COMMISSION, |  |
 |  |  |
 | Plaintiff, |  |
